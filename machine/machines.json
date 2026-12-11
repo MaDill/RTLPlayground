@@ -395,6 +395,11 @@
     "pcb": "PCB_SWTG024AS_V1_0_16584"
   },
   {
+    "machine": "HORACO_ZX_SWTG015AS",
+    "friendly_name": "Horaco ZX-SWTG015AS",
+    "pcb": "PCB_SWTG115AS_V1_0_11639"
+  },
+  {
     "machine": "SODOLA_SL902_SWTGW218AS",
     "friendly_name": "Sodola SL902-SWTGW218AS",
     "pcb": "PCB_SWTG018AS_V2_1_0_19030"
